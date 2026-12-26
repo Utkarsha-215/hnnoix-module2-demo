@@ -441,3 +441,18 @@ footer[id] {
   outline-offset: -2px;
   box-shadow: inset 0 0 0 9999px rgba(24, 72, 144, 0.03);
 }
+/* Mobile */
+@media (max-width: 600px) {
+  .header-inner { min-height: 0; gap: 8px 12px; padding-block: 10px; }
+  .brand-logo { height: 40px; max-width: 170px; }
+  .nav-links { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 20px; }
+  .nav-links a { flex-shrink: 0; white-space: nowrap; padding-block: 6px; }
+  section[id], footer[id] { scroll-margin-top: 120px; }
+
+  .research-map { aspect-ratio: 1; }
+  .map-label { max-width: 40%; font-size: 12px; line-height: 17px; }
+  .map-header { left: 16px; right: 16px; top: 18px; font-size: 11px; letter-spacing: 0.8px; }
+  .map-footer { left: 16px; right: 16px; bottom: 14px; font-size: 12px; }
+
+  .focus-inner { flex-direction: column; align-items: flex-start; gap: 6px; }
+}
